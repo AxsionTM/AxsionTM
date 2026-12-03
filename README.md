@@ -28,7 +28,6 @@
 | [**wildberries-tracker**](https://github.com/AxsionTM/wildberries-tracker) | Мониторинг цен и наличия товаров Wildberries: Telegram-бот + Mini App. |
 | [**telegram-ai-bot**](https://github.com/AxsionTM/telegram-ai-bot) | AI-бот на Google Gemini: общение с нейросетью, история чатов, Mini App. |
 | [**nexora-system**](https://github.com/AxsionTM/nexora-system) | SaaS для бизнеса: заказы, товары, клиенты, расходы, команда, AI-ассистент. React, Django, PostgreSQL. |
-| [**vape-market**](https://github.com/AxsionTM/vape-market) | Telegram Mini App маркетплейс: каталог и объявления. Next.js, TypeScript, PostgreSQL, Vercel. |
 
 ## Работы
 
