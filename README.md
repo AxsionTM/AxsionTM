@@ -23,12 +23,25 @@
 
 | Проект | Что это |
 |---|---|
-| [**TaskFlow**](https://github.com/AxsionTM/TaskFlow) | Платформа управления задачами: проекты, канбан, календарь, подзадачи, привычки, цели, Pomodoro, AI-инструменты. Next.js, TypeScript, Prisma, PostgreSQL. |
+| [**TaskFlow**](https://github.com/AxsionTM/TaskFlow) · [живое демо](https://task-flow-wheat-sigma.vercel.app) | Платформа управления задачами: проекты, канбан, календарь, подзадачи, привычки, цели, Pomodoro, AI-инструменты. Next.js, TypeScript, Prisma, PostgreSQL. |
 | [**telegram-crm-bot**](https://github.com/AxsionTM/telegram-crm-bot) | CRM внутри Telegram: приём заявок, статусы, Excel-база, Email/Telegram-уведомления, админ-панель. |
 | [**wildberries-tracker**](https://github.com/AxsionTM/wildberries-tracker) | Мониторинг цен и наличия товаров Wildberries: Telegram-бот + Mini App. |
 | [**telegram-ai-bot**](https://github.com/AxsionTM/telegram-ai-bot) | AI-бот на Google Gemini: общение с нейросетью, история чатов, Mini App. |
 | [**nexora-system**](https://github.com/AxsionTM/nexora-system) | SaaS для бизнеса: заказы, товары, клиенты, расходы, команда, AI-ассистент. React, Django, PostgreSQL. |
 | [**vape-market**](https://github.com/AxsionTM/vape-market) | Telegram Mini App маркетплейс: каталог и объявления. Next.js, TypeScript, PostgreSQL, Vercel. |
+
+## Работы
+
+**TaskFlow — платформа продуктивности** · [живое демо](https://task-flow-wheat-sigma.vercel.app)
+
+[![TaskFlow](https://raw.githubusercontent.com/AxsionTM/AxsionTM/main/assets/taskflow.jpg)](https://task-flow-wheat-sigma.vercel.app)
+
+**Telegram AI-бот — чат с нейросетью и Mini App**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AxsionTM/telegram-ai-bot/main/docs/screenshots/hero-screen.png" width="49%" />
+  <img src="https://raw.githubusercontent.com/AxsionTM/telegram-ai-bot/main/docs/screenshots/chat-screen.png" width="49%" />
+</p>
 
 ## Стек
 
