@@ -2,10 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=8A2BE2&center=true&vCenter=true&width=720&height=60&lines=Python+%2F+JavaScript+Developer;Telegram+Bots+%26+Automation;Mini+Apps+%26+AI+Integrations" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header" />
-</p>
-
 ## Обо мне
 
 Разработчик на **Python** и **JavaScript**. Делаю Telegram-ботов, автоматизацию и веб-приложения под задачи бизнеса: от приёма заявок и уведомлений до Mini App с базой данных и AI-ассистентом.
@@ -59,7 +55,3 @@
 
 - Telegram: [@AxsionTM](https://t.me/AxsionTM)
 - Kwork: [kwork.ru/user/ignatevm601](https://kwork.ru/user/ignatevm601)
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</p>
